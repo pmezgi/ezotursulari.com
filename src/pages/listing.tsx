@@ -36,9 +36,9 @@ export function ListingPage({
   return (
     <>
       {hero ? (
-        <section className="relative h-[340px] overflow-hidden border-b border-border">
+        <section className="relative overflow-hidden border-b border-border">
           <Waves />
-          <div className="container-content relative flex h-full flex-col justify-end pb-10">
+          <div className="container-content relative py-8 md:py-12">
             <Breadcrumb items={breadcrumb} className="mb-4" />
             <h1 className="text-balance text-h1">{title}</h1>
             <p className="mt-5 max-w-lg text-pretty text-lead text-muted-foreground">{description}</p>
