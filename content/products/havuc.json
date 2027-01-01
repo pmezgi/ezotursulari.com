@@ -1,0 +1,58 @@
+{
+  "title": "Havuç Turşusu",
+  "published": true,
+  "category": "fermente",
+  "description": "İlaçsız havuçtan, katkısız, sirke kullanmadan doğal fermantasyonla hazırlanan havuç turşusu. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/havuc-1.webp",
+      "alt": "Havuç Turşusu"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 350,
+      "sku": "HAV-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 280,
+      "sku": "HAV-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 470,
+      "sku": "HAV-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 376,
+      "sku": "HAV-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz",
+    "Doğal Fermantasyon"
+  ],
+  "ingredients": "Havuç, su, kaya tuzu",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Sirke kullanılmadan doğal fermantasyonla; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Havuç Turşusu — İlaçsız, Doğal Fermente",
+    "description": "İlaçsız havuçtan, sirke kullanmadan doğal fermantasyonla hazırlanan katkısız havuç turşusu. Türkiye'ye kargo."
+  }
+}

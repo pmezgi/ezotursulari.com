@@ -1,0 +1,61 @@
+{
+  "title": "Acı Biber Turşusu",
+  "published": true,
+  "category": "acili",
+  "description": "İlaçsız acı biberden, katkısız, geleneksel yöntemle hazırlanan acı biber turşusu. Cam kavanoz veya plastik ambalaj seçenekleriyle, elle işçilik.",
+  "images": [
+    {
+      "src": "/images/aci-biber-1.webp",
+      "alt": "Acı Biber Turşusu"
+    },
+    {
+      "src": "/images/aci-biber-2.webp",
+      "alt": "Acı Biber Turşusu — görünüm 2"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "ACB-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "ACB-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 610,
+      "sku": "ACB-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 488,
+      "sku": "ACB-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Acı biber, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Acı Biber Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız acı biberden geleneksel yöntemle hazırlanan katkısız acı biber turşusu. Cam kavanoz veya plastik; Eskişehir'den kargo."
+  }
+}

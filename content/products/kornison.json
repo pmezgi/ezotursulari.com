@@ -1,0 +1,54 @@
+{
+  "title": "Kornişon Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız tarımla yetişen kornişonlardan, katkısız ve koruyucusuz; geleneksel yöntemle hazırlanan çıtır kornişon turşusu. Cam kavanoz ya da plastik ambalajda; 660 ml, 750 ml ve 1 L seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/kornison-1.webp",
+      "alt": "Kornişon Turşusu"
+    },
+    {
+      "src": "/images/kornison-2.webp",
+      "alt": "Kornişon Turşusu — görünüm 2"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 380,
+      "sku": "KRN-K-660",
+      "inStock": true
+    },
+    {
+      "size": "750 ml",
+      "pack": "Plastik",
+      "price": 450,
+      "sku": "KRN-B-750ML-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "KRN-B-1L",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Kornişon, su, kaya tuzu, sarımsak, dereotu, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Kornişon Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız tarım kornişonundan, katkısız, geleneksel yöntemle hazırlanan çıtır kornişon turşusu. Cam kavanoz ya da plastik; Türkiye'ye kargo."
+  }
+}

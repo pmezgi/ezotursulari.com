@@ -1,0 +1,69 @@
+{
+  "title": "Soğan Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız arpacık/soğandan, katkısız, geleneksel yöntemle hazırlanan klasik soğan turşusu. Cam kavanoz veya plastik ambalaj seçenekleriyle, elle işçilik.",
+  "images": [
+    {
+      "src": "/images/sogan-1.webp",
+      "alt": "Soğan turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/sogan-2.webp",
+      "alt": "Soğan turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/sogan-3.webp",
+      "alt": "Soğan turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/sogan-4.webp",
+      "alt": "Soğan turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 400,
+      "sku": "SOG-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 320,
+      "sku": "SOG-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 540,
+      "sku": "SOG-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 432,
+      "sku": "SOG-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Arpacık soğan, su, kaya tuzu, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Soğan Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız arpacık soğandan geleneksel yöntemle hazırlanan katkısız soğan turşusu. Cam kavanoz veya plastik; Eskişehir'den kargo."
+  }
+}

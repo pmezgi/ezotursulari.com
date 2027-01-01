@@ -1,0 +1,62 @@
+{
+  "title": "Bahçe Pancarı Turşusu",
+  "published": true,
+  "category": "fermente",
+  "description": "İlaçsız kırmızı pancardan, sirke kullanmadan doğal fermantasyonla hazırlanan pancar turşusu. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/bahce-pancari-1.webp",
+      "alt": "Bahçe Pancarı Turşusu"
+    },
+    {
+      "src": "/images/bahce-pancari-2.webp",
+      "alt": "Bahçe pancarı turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "PAN-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "PAN-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 550,
+      "sku": "PAN-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 440,
+      "sku": "PAN-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz",
+    "Doğal Fermantasyon"
+  ],
+  "ingredients": "Kırmızı pancar, su, kaya tuzu",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Sirke kullanılmadan doğal fermantasyonla; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Bahçe Pancarı Turşusu — İlaçsız, Doğal Fermente",
+    "description": "İlaçsız pancardan, sirke kullanmadan doğal fermantasyonla hazırlanan katkısız pancar turşusu. Türkiye'ye kargo."
+  }
+}

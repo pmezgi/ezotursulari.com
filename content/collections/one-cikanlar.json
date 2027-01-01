@@ -1,0 +1,12 @@
+{
+  "title": "Öne Çıkanlar",
+  "description": "İlk siparişte nereden başlayacağını bilemeyenlere salatalık turşusunu öneriyoruz: en tanıdık tat, sofrada her yemeğin yanına gider. İlaçsız tarımla yetişen salatalıkları dereotu, sarımsak, kaya tuzlu salamura ve üzüm sirkesiyle, geleneksel yöntemle elle hazırlıyoruz.",
+  "allProducts": false,
+  "products": [
+    "salatalik"
+  ],
+  "seo": {
+    "title": "Başlangıç İçin Önerimiz",
+    "description": "İlk kez sipariş vereceklere önerimiz salatalık turşusu: en tanıdık tat, her yemeğin yanına gider. İlaçsız salatalıkla, geleneksel yöntemle elle hazırlanır."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Top Biber Turşusu",
+  "published": true,
+  "category": "acili",
+  "description": "İlaçsız top biberden, katkısız, geleneksel yöntemle hazırlanan acı turşu. Cam kavanoz veya plastik ambalaj seçenekleriyle, elle işçilik.",
+  "images": [
+    {
+      "src": "/images/top-cin-biber-1.webp",
+      "alt": "Top Biber Turşusu"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "TCB-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "TCB-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 610,
+      "sku": "TCB-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 488,
+      "sku": "TCB-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Top cin biber, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Top Cin Biber Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız top cin biberden geleneksel yöntemle hazırlanan katkısız acı turşu. Cam kavanoz veya plastik; Eskişehir'den kargo."
+  }
+}

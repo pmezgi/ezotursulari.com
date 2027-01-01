@@ -1,0 +1,67 @@
+{
+  "title": "Salatalık Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız tarımla yetişen salatalıklardan, katkısız ve koruyucusuz; geleneksel yöntemle, elle hazırlanır. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/salatalik-1.webp",
+      "alt": "Salatalık Turşusu"
+    },
+    {
+      "src": "/images/salatalik-2.webp",
+      "alt": "Salatalık Turşusu — görünüm 2"
+    },
+    {
+      "src": "/images/salatalik-3.webp",
+      "alt": "Salatalık Turşusu — görünüm 3"
+    },
+    {
+      "src": "/images/salatalik-4.webp",
+      "alt": "Salatalık turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/salatalik-5.webp",
+      "alt": "Salatalık turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/salatalik-6.webp",
+      "alt": "Salatalık turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/salatalik-7.webp",
+      "alt": "Salatalık turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 400,
+      "sku": "SAL-K",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 550,
+      "sku": "SAL-B",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Salatalık, su, kaya tuzu, sarımsak, dereotu, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Salatalık Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız tarım salatalığından, katkısız, geleneksel yöntemle. Elle işçilik; cam kavanoz veya plastik. Eskişehir'den Türkiye'ye kargo."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Bamya Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız körpe bamyalardan, katkısız ve koruyucusuz; geleneksel yöntemle, elle hazırlanır. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/bamya-1.webp",
+      "alt": "Bamya Turşusu"
+    },
+    {
+      "src": "/images/bamya-2.webp",
+      "alt": "Bamya Turşusu — görünüm 2"
+    }
+  ],
+  "variants": [
+    {
+      "size": "750 ml",
+      "pack": "Plastik",
+      "price": 600,
+      "sku": "BAM-750ML-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1,3 L",
+      "pack": "Plastik",
+      "price": 900,
+      "sku": "BAM-13L-PLS",
+      "inStock": true
+    },
+    {
+      "size": "2 L",
+      "pack": "Plastik",
+      "price": 1500,
+      "sku": "BAM-2L-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Bamya, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Bamya Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız körpe bamyadan geleneksel yöntemle, elle hazırlanan katkısız ve koruyucusuz bamya turşusu. Eskişehir'den kargo."
+  }
+}

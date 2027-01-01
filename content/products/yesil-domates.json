@@ -1,0 +1,58 @@
+{
+  "title": "Yeşil Domates Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız yeşil domateslerden, katkısız ve koruyucusuz; geleneksel yöntemle, elle hazırlanır. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/yesil-domates-1.webp",
+      "alt": "Yeşil Domates Turşusu"
+    },
+    {
+      "src": "/images/yesil-domates-2.webp",
+      "alt": "Yeşil domates turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/yesil-domates-3.webp",
+      "alt": "Yeşil domates turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 300,
+      "sku": "YDM-K",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 500,
+      "sku": "YDM-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 400,
+      "sku": "YDM-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Yeşil domates, su, kaya tuzu, sarımsak, dereotu, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Yeşil Domates Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız yeşil domatesten geleneksel yöntemle, elle hazırlanan katkısız ve koruyucusuz turşu. Eskişehir'den kargo."
+  }
+}

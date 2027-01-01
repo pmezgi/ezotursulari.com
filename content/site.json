@@ -1,0 +1,34 @@
+{
+  "name": "Ezo Turşuları",
+  "url": "https://ezotursulari.com",
+  "tagline": "İlaçsız tarım • geleneksel yöntem • elle işçilik. Katkısız, butik turşular.",
+  "description": "Eskişehir'den; ilaçsız sebzelerle, geleneksel yöntemle elle hazırlanan katkısız butik turşular. Cam kavanoz veya plastik ambalaj seçenekleriyle Türkiye'ye kargo.",
+  "announcement": {
+    "enabled": true,
+    "text": "Türkiye geneli hızlı kargo · 1–3 iş günü içinde kapınızda",
+    "linkText": "Turşuları keşfet",
+    "linkUrl": "/products"
+  },
+  "contact": {
+    "email": "info@ezotursulari.com",
+    "city": "Eskişehir",
+    "instagram": "ezotursulari"
+  },
+  "whatsapp": {
+    "phone": "+905396581408",
+    "greeting": "Merhaba, web sitenizden sipariş vermek istiyorum:",
+    "closing": "Ad Soyad:\nTeslimat adresi:"
+  },
+  "shipping": {
+    "fee": 300,
+    "minDays": 1,
+    "maxDays": 3,
+    "summary": "DHL Türkiye ile genellikle 1–3 iş günü içinde teslim · Özenli paket",
+    "cartNote": "Kargo ücreti dahil değildir; siparişiniz WhatsApp'ta onaylanırken bildirilir",
+    "details": [
+      "Siparişler DHL Türkiye ile gönderilir; genellikle 1-3 iş günü içinde adresinize ulaşır. Kargo ücreti, siparişiniz WhatsApp üzerinden onaylanırken bildirilir.",
+      "Gıda ürünü olduğu için hijyen ve gıda güvenliği gereği iade ve değişim kabul edilmez; kargoda hasar gören veya hatalı gönderilen ürünler için yenisini gönderiyoruz."
+    ]
+  },
+  "paymentNote": "Havale/EFT ile güvenli ödeme"
+}

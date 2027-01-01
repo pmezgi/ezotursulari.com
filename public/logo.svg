@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 44" fill="none" role="img" aria-label="Ezo Turşuları">
+  <path d="M9 31 C9 18 20 12 27 12 C27 25 18 31 11 31 Z" fill="#6AA84F"/>
+  <path d="M18 13 C18 21 14 27 10 30" stroke="#2F5A28" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+  <text x="35" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" fill="#2F5A28" letter-spacing="0.3">Ezo</text>
+  <text x="93" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="400" fill="#3A2E20" letter-spacing="0.3">Turşuları</text>
+</svg>

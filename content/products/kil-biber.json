@@ -1,0 +1,61 @@
+{
+  "title": "Kıl Biber Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız kıl biberden, katkısız, geleneksel yöntemle hazırlanan kıl biber turşusu. Cam kavanoz veya plastik ambalaj seçenekleriyle, elle işçilik.",
+  "images": [
+    {
+      "src": "/images/kil-biber-1.webp",
+      "alt": "Kıl biber turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/kil-biber-2.webp",
+      "alt": "Kıl biber turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "KLB-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "KLB-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 610,
+      "sku": "KLB-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 488,
+      "sku": "KLB-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Kıl biber, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Kıl Biber Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız kıl biberden geleneksel yöntemle hazırlanan katkısız kıl biber turşusu. Cam kavanoz veya plastik; Eskişehir'den kargo."
+  }
+}

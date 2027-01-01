@@ -1,0 +1,65 @@
+{
+  "title": "Çalı Fasulye Turşusu",
+  "published": true,
+  "category": "klasik",
+  "description": "İlaçsız çalı fasulyesinden, katkısız ve koruyucusuz; geleneksel yöntemle, elle hazırlanır. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/cali-fasulye-1.webp",
+      "alt": "Çalı Fasulye Turşusu"
+    },
+    {
+      "src": "/images/cali-fasulye-2.webp",
+      "alt": "Çalı fasulye turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/cali-fasulye-3.webp",
+      "alt": "Çalı fasulye turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "FAS-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "FAS-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 650,
+      "sku": "FAS-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 520,
+      "sku": "FAS-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Çalı fasulye, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Çalı Fasulye Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız çalı fasulyesinden geleneksel yöntemle, elle hazırlanan katkısız ve koruyucusuz turşu. Eskişehir'den kargo."
+  }
+}

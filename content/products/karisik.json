@@ -1,0 +1,101 @@
+{
+  "title": "Karışık Turşu",
+  "published": true,
+  "category": "karisik-kat",
+  "description": "Mevsim sebzeleriyle, siparişe özel hazırlanan karışık turşu. İlaçsız, katkısız; cam kavanoz veya plastik ambalaj seçenekleriyle. Siparişe özel hazırlandığı için hazırlık süresi biraz uzayabilir.",
+  "images": [
+    {
+      "src": "/images/karisik-1.webp",
+      "alt": "Karışık Turşu"
+    },
+    {
+      "src": "/images/karisik-2.webp",
+      "alt": "Karışık turşu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/karisik-3.webp",
+      "alt": "Karışık turşu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/karisik-4.webp",
+      "alt": "Karışık turşu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/karisik-5.webp",
+      "alt": "Karışık turşu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 550,
+      "sku": "KAR-1L",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 440,
+      "sku": "KAR-1L-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1,5 L",
+      "pack": "Cam Kavanoz",
+      "price": 1300,
+      "sku": "KAR-15L",
+      "inStock": true
+    },
+    {
+      "size": "1,5 L",
+      "pack": "Plastik",
+      "price": 1040,
+      "sku": "KAR-15L-PLS",
+      "inStock": true
+    },
+    {
+      "size": "3 L",
+      "pack": "Cam Kavanoz",
+      "price": 1800,
+      "sku": "KAR-3L",
+      "inStock": true
+    },
+    {
+      "size": "3 L",
+      "pack": "Plastik",
+      "price": 1440,
+      "sku": "KAR-3L-PLS",
+      "inStock": true
+    },
+    {
+      "size": "5 L",
+      "pack": "Cam Kavanoz",
+      "price": 2500,
+      "sku": "KAR-5L",
+      "inStock": true
+    },
+    {
+      "size": "5 L",
+      "pack": "Plastik",
+      "price": 2000,
+      "sku": "KAR-5L-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Mevsim sebzeleri (lahana, havuç, biber, salatalık vb.), su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Karışık Turşu — Mevsim Sebzeli, Siparişe Özel",
+    "description": "Mevsim sebzeleriyle siparişe özel karışık turşu, acı veya tatlı. İlaçsız, katkısız. 1 L, 1,5 L, 3 L ve 5 L seçenekleri."
+  }
+}

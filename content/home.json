@@ -1,0 +1,99 @@
+{
+  "seo": {
+    "title": "Ezo Turşuları — İlaçsız, Doğal Fermente Turşu | Eskişehir",
+    "description": "Eskişehir'den; ilaçsız sebzelerle, geleneksel yöntemle elle hazırlanan katkısız butik turşular. Cam kavanoz veya plastik ambalajla Türkiye'ye kargo."
+  },
+  "hero": {
+    "title": "İlaçsız, doğal fermente turşular",
+    "text": "İlaçsız tarım • geleneksel yöntem • elle işçilik. Katkısız, butik turşular.",
+    "buttonText": "Tümünü keşfet"
+  },
+  "values": [
+    {
+      "icon": "sprout",
+      "text": "İlaçsız tarım"
+    },
+    {
+      "icon": "leaf",
+      "text": "Katkısız"
+    },
+    {
+      "icon": "package",
+      "text": "Özenli paket"
+    },
+    {
+      "icon": "truck",
+      "text": "Türkiye'ye kargo"
+    }
+  ],
+  "productsTitle": "Turşularımız",
+  "categoriesTitle": "Kategoriler",
+  "craft": {
+    "title": "Elle, ince işçilikle",
+    "text": "Lahanayı elle, tek tek yoğuruyoruz; doğru sıcaklıkta, sirke kullanmadan sabırla fermente ediyoruz. Cam kavanoz ya da plastik ambalaj — tercih sizin.",
+    "buttonText": "Koleksiyonu keşfet",
+    "image": {
+      "src": "/images/bahce-pancari-1.webp",
+      "alt": "Bahçe Pancarı Turşusu"
+    }
+  },
+  "why": {
+    "title": "Neden Ezo Turşuları?",
+    "items": [
+      {
+        "title": "İlaçsız sebze",
+        "text": "Tarla ilacı kalıntısı içermeyen, ilaçsız tarımla yetişen sebzeler."
+      },
+      {
+        "title": "Geleneksel yöntem",
+        "text": "Kaya tuzlu salamurada, geleneksel usulle ve sabırla; katkısız, koruyucusuz."
+      },
+      {
+        "title": "Mevsimine özel",
+        "text": "Cumartesi Sakarıılıca'dan alınır, pazar hazırlanır — taze ve mevsiminde. Özenli paket."
+      }
+    ]
+  },
+  "instagram": {
+    "title": "Instagram'da biz",
+    "text": "Günlük üretimimizi, taze turşularımızı ve mutfağımızdan kareleri Instagram'da paylaşıyoruz. Takip edin, yeni ürünlerden ve sezonluk turşulardan ilk siz haberdar olun."
+  },
+  "faq": {
+    "eyebrow": "Yardım",
+    "title": "Sıkça Sorulan Sorular",
+    "text": "Ezo Turşuları hakkında en çok merak edilenleri sizin için derledik.",
+    "items": [
+      {
+        "question": "Siparişim ne kadar sürede kargoya verilir ve elime ulaşır?",
+        "answer": "Siparişleriniz DHL Türkiye ile gönderilir ve genellikle 1-3 iş günü içinde adresinize ulaşır. Hafta sonu ve resmi tatiller bu süreye dahil değildir."
+      },
+      {
+        "question": "Turşuları nasıl saklamalıyım?",
+        "answer": "Kavanozları serin ve güneş görmeyen bir yerde saklayabilirsiniz. Açtıktan sonra buzdolabında, ağzı kapalı şekilde muhafaza etmenizi öneririz. Turşuların salamura suyunun içinde kalması tazeliğini korur."
+      },
+      {
+        "question": "Ürünlerin raf ömrü ne kadar?",
+        "answer": "Açılmamış kavanozların raf ömrü, serin ve kuru koşullarda saklandığında yaklaşık 12 aydır. Üretim ve son tüketim tarihini her kavanozun etiketinde bulabilirsiniz. Açtıktan sonra buzdolabında saklayıp kısa sürede tüketmeniz en iyi lezzeti verir."
+      },
+      {
+        "question": "İade ve değişim yapabilir miyim?",
+        "answer": "Turşu bir gıda ürünü olduğu için, hijyen ve gıda güvenliği gereği iade ve değişim kabul edilmez. Kargoda hasar gören veya hatalı gönderilen ürünlerde bizimle iletişime geçmeniz halinde yeni ürün gönderiyoruz."
+      },
+      {
+        "question": "Hangi ödeme yöntemlerini kullanabilirim?",
+        "answer": "Ödemelerinizi havale/EFT ile yapabilirsiniz. Sipariş sonrası size iletilen IBAN numarasına ödemenizi gerçekleştirdiğinizde siparişiniz hazırlanmaya başlar. Açıklama kısmına ad-soyad ve sipariş bilginizi yazmanız yeterlidir."
+      },
+      {
+        "question": "Ürünler katkısız mı? Hangi ambalajlarda gönderiliyor?",
+        "answer": "Evet, turşularımız koruyucu ve katkı maddesi kullanılmadan, geleneksel yöntemlerle elle hazırlanır. Turşularımızın çoğunu cam kavanoz veya plastik ambalaj seçeneğiyle sipariş edebilirsiniz. Lahana, pancar ve havuç turşularımız sirke kullanılmadan doğal fermantasyonla hazırlanır."
+      }
+    ]
+  },
+  "story": {
+    "title": "Bizim hikâyemiz",
+    "paragraphs": [
+      "Eskişehir Sakarıılıca bölgesinde ilaçsız tarım yapan üreticiden aldığımız sebzelerle, geleneksel yöntemle hazırlanan butik turşular.",
+      "Katkı maddesi yok, koruyucu yok. Elle, tek tek, ince işçilikle; cam kavanoz veya plastik ambalajda."
+    ]
+  }
+}

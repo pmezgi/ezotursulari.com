@@ -1,0 +1,51 @@
+{
+  "title": "Zencefil Turşusu",
+  "published": true,
+  "category": "ozel",
+  "description": "İlaçsız zencefilden, geleneksel yöntemle hazırlanan özel turşu. Yoğun aromalı; cam kavanozda, 250 ml ve 420 ml seçenekleriyle. Elle işçilik.",
+  "images": [
+    {
+      "src": "/images/zencefil-1.webp",
+      "alt": "Zencefil turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/zencefil-2.webp",
+      "alt": "Zencefil Turşusu — görünüm 2"
+    },
+    {
+      "src": "/images/zencefil-3.webp",
+      "alt": "Zencefil Turşusu — görünüm 3"
+    }
+  ],
+  "variants": [
+    {
+      "size": "250 ml",
+      "pack": "Cam Kavanoz",
+      "price": 400,
+      "sku": "ZEN-K",
+      "inStock": true
+    },
+    {
+      "size": "420 ml",
+      "pack": "Cam Kavanoz",
+      "price": 500,
+      "sku": "ZEN-B",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Zencefil, su, kaya tuzu, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Zencefil Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız zencefilden geleneksel yöntemle hazırlanan yoğun aromalı, katkısız özel turşu. Eskişehir'den kargo."
+  }
+}

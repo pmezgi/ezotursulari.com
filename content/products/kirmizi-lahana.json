@@ -1,0 +1,62 @@
+{
+  "title": "Kırmızı Lahana Turşusu",
+  "published": true,
+  "category": "fermente",
+  "description": "İlaçsız kırmızı lahanadan, elle yoğrularak, sirke kullanmadan doğal fermantasyonla hazırlanır; doğal parlak rengiyle. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/kirmizi-lahana-1.webp",
+      "alt": "Kırmızı lahana turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/kirmizi-lahana-2.webp",
+      "alt": "Kırmızı lahana turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "KLH-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "KLH-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 550,
+      "sku": "KLH-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 440,
+      "sku": "KLH-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz",
+    "Doğal Fermantasyon"
+  ],
+  "ingredients": "Kırmızı lahana, su, kaya tuzu, limon",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Sirke kullanılmadan doğal fermantasyonla; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Kırmızı Lahana Turşusu — İlaçsız, Doğal Fermente",
+    "description": "İlaçsız kırmızı lahanadan, elle yoğrularak ve sirke kullanmadan doğal fermantasyonla hazırlanan katkısız turşu."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Jalapeño Turşusu",
+  "published": true,
+  "category": "acili",
+  "description": "İlaçsız jalapeño biberinden, katkısız, geleneksel yöntemle. Dengeli acı, çıtır doku. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/jalapeno-1.webp",
+      "alt": "Jalapeño turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/jalapeno-2.webp",
+      "alt": "Jalapeño Turşusu — görünüm 2"
+    },
+    {
+      "src": "/images/jalapeno-3.webp",
+      "alt": "Jalapeño Turşusu — görünüm 3"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "JAL-K",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 610,
+      "sku": "JAL-B",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Jalapeño biber, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Jalapeño Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız jalapeño biberinden geleneksel yöntemle hazırlanan katkısız acı turşu. Dengeli acı, çıtır doku. Türkiye'ye kargo."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Beyaz Lahana Turşusu",
+  "published": true,
+  "category": "fermente",
+  "description": "İlaçsız beyaz lahanadan, elle tek tek yoğrularak, sirke kullanmadan doğal fermantasyonla hazırlanır. Cam kavanoz veya plastik ambalaj seçenekleriyle.",
+  "images": [
+    {
+      "src": "/images/beyaz-lahana-1.webp",
+      "alt": "Beyaz lahana turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/beyaz-lahana-2.webp",
+      "alt": "Beyaz lahana turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 350,
+      "sku": "BLH-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 280,
+      "sku": "BLH-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "BLH-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "BLH-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz",
+    "Doğal Fermantasyon"
+  ],
+  "ingredients": "Beyaz lahana, su, kaya tuzu, limon",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Sirke kullanılmadan doğal fermantasyonla; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Beyaz Lahana Turşusu — İlaçsız, Doğal Fermente",
+    "description": "İlaçsız beyaz lahanadan, elle yoğrularak ve sirke kullanmadan doğal fermantasyonla hazırlanan katkısız turşu."
+  }
+}

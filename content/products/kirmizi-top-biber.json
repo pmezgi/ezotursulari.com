@@ -1,0 +1,61 @@
+{
+  "title": "Kırmızı Top Biber Turşusu",
+  "published": true,
+  "category": "acili",
+  "description": "İlaçsız kırmızı top biberden, katkısız, geleneksel yöntemle hazırlanan turşu. Cam kavanoz veya plastik ambalaj seçenekleriyle, elle işçilik.",
+  "images": [
+    {
+      "src": "/images/kirmizi-top-biber-1.webp",
+      "alt": "Kırmızı top biber turşusu - Ezo Turşuları"
+    },
+    {
+      "src": "/images/kirmizi-top-biber-2.webp",
+      "alt": "Kırmızı top biber turşusu - Ezo Turşuları"
+    }
+  ],
+  "variants": [
+    {
+      "size": "660 ml",
+      "pack": "Cam Kavanoz",
+      "price": 450,
+      "sku": "KTB-K",
+      "inStock": true
+    },
+    {
+      "size": "660 ml",
+      "pack": "Plastik",
+      "price": 360,
+      "sku": "KTB-K-PLS",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Cam Kavanoz",
+      "price": 610,
+      "sku": "KTB-B",
+      "inStock": true
+    },
+    {
+      "size": "1 L",
+      "pack": "Plastik",
+      "price": 488,
+      "sku": "KTB-B-PLS",
+      "inStock": true
+    }
+  ],
+  "badges": [
+    "İlaçsız",
+    "Katkısız",
+    "Cam Kavanoz"
+  ],
+  "ingredients": "Kırmızı top biber, su, kaya tuzu, sarımsak, üzüm sirkesi",
+  "allergens": "Sarımsak içerebilir. Hardal/kereviz de işlenen bir üretim ortamında hazırlanır.",
+  "storage": "Serin ve güneş görmeyen yerde saklayın; açtıktan sonra buzdolabında tüketin.",
+  "shelfLife": "Açılmadan 12 ay; açıldıktan sonra buzdolabında yaklaşık 1 ay.",
+  "origin": "Sakarıılıca / Eskişehir — Ezo Turşuları",
+  "production": "Geleneksel yöntemle; elle, ilaçsız sebzelerle hazırlanır.",
+  "seo": {
+    "title": "Kırmızı Top Biber Turşusu — İlaçsız, Katkısız",
+    "description": "İlaçsız kırmızı top biberden geleneksel yöntemle hazırlanan katkısız turşu. Cam kavanoz veya plastik; Eskişehir'den kargo."
+  }
+}
